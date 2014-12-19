@@ -4,7 +4,7 @@ The details of the hack day are still being worked out.  It might be as soon as 
 
 ## About astronomy hacking
 
-Hack day (or week) events are already popular in many domains and are increasingly popular in astronomy.  The term *hacking* in this context is synonymous with "creative computing", and has no relationship to its use for malicious programing popularized in the news media.  A hack day consists of collaborative focused work effort, typically on a self-contained coding project.  Ideas are pitched at the beginning of the day.  Self-assembled teams work together with limited time to achieve a common goal.  At the end of the hack day the teams present their product.  Above all, a hack day is useful to learn from our colleagues, and maybe create something novel that could not have emerged without the confluence of skills unique to the people in the room.  
+Hack day events are already popular in many domains and are increasingly popular in astronomy.  The term *hacking* in this context is synonymous with "creative computing", and has no relationship to its use for malicious programing popularized in the news media.  A hack day consists of collaborative focused work effort, typically on a self-contained coding project.  Ideas are pitched at the beginning of the day.  Self-assembled teams work together with limited time to achieve a common goal.  At the end of the hack day the teams present their product.  Above all, a hack day is useful to learn from our colleagues, and maybe create something novel that could not have emerged without the confluence of skills unique to the people in the room.  
 
 Here is a list of astronomy hacking events in the last year:
 
