@@ -2,4 +2,4 @@
 
 - [Michael Gully-Santiago](http://www.as.utexas.edu/~gully) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/gully/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/gully_/)
 
-- TBD
+- [Kevin Gullikson](http://www.as.utexas.edu/~kgulliks) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/kgullikson88/)
