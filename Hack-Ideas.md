@@ -12,3 +12,6 @@ We could expand on existing analysis of this dataset.  See Gully's [VoxCharta re
 
 + **Visualizing AAS Job Register dataset** (gully)
 We could expand on existing analysis of this dataset.  See Gully's [AASJobRegister repo](https://github.com/gully/AASjobRegister).
+
++ **Starting a curated list of awesome-astronomy-tools** (stefano)
+Create a curated/opinionated list of useful libraries, tools, configurations files that might be useful to the modern astronomer. See this [awesome list of awesome awesomeness](https://github.com/bayandin/awesome-awesomeness). In the long term, get it out and ask other people to PR to add to it.
