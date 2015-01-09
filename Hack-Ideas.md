@@ -5,7 +5,7 @@ You are invited to edit this page.
 The [Bokeh Plot Library](http://bokeh.pydata.org/) for Python is in version 0.7.  It is being actively developed in Austin, and is rapidly gaining neat features for interactive visualization in the browser.
 
 + **Experimenting with StarFish and IGRINS data for robust stellar properties measurement** (gully)
-Recently Ian Czekala released [Starfish](https://github.com/iancze/Starfish), a package for robust inference of stellar spectra.
+Recently Ian Czekala released [Starfish](https://github.com/iancze/Starfish), a package for robust inference of stellar spectra.  Kevin seconds this one. Perhaps we could even try to get something together for IGRINS users to easily use.
 
 + **Visualizing the VoxCharta dataset** (gully)
 We could expand on existing analysis of this dataset.  See Gully's [VoxCharta repo](https://github.com/gully/VoxCharta).
