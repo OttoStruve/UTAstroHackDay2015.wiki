@@ -8,5 +8,5 @@
 
 - [Andrew Mann](http://www.as.utexas.edu/~amann) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/awmann/)
 
-- [Yao-Lun Yang] [![github icon]
+- Yao-Lun Yang [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/yaolun/)
