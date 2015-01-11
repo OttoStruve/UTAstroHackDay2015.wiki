@@ -10,3 +10,6 @@
 
 - Yao-Lun Yang [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/yaolun/)
+
+- Greg Mace [![github icon]
+(http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/gmace/)
