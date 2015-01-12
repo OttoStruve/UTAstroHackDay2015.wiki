@@ -13,3 +13,5 @@
 
 - Greg Mace [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/gmace/)
+
+- [Stefano Meschiari](http://www.stefanom.org) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/stefano-meschiari)
