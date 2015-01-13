@@ -15,3 +15,5 @@
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/gmace/)
 
 - [Stefano Meschiari](http://www.stefanom.org) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/stefano-meschiari)
+
+- [Sarah Tuttle](http://astrotuttle.wordpress.com) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/sarallelagram/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/niais/)
