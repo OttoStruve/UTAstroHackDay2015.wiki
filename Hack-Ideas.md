@@ -1,8 +1,9 @@
 ## Ideas for the hack day
 You are invited to edit this page.
 
-+ **Experimenting with interactive visualization in the Browser with MPLD3 and Bokeh plot library** (gully)
++ **Experimenting with interactive visualization in the Browser with MPLD3 and Bokeh plot library** (gully). (ivan): I'd like to try this using some "classic" astronomy data sets like the Galactic globular/open cluster distribution, SNe and dark energy, the solar composition, etc. Other ideas?
 The [Bokeh Plot Library](http://bokeh.pydata.org/) for Python is in version 0.7.  It is being actively developed in Austin, and is rapidly gaining neat features for interactive visualization in the browser.
+
 
 + **Experimenting with StarFish and IGRINS data for robust stellar properties measurement** (gully)
 Recently Ian Czekala released [Starfish](https://github.com/iancze/Starfish), a package for robust inference of stellar spectra.  Kevin seconds this one. Perhaps we could even try to get something together for IGRINS users to easily use.
