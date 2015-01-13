@@ -9,3 +9,6 @@ Recently Ian Czekala released [Starfish](https://github.com/iancze/Starfish), a 
 
 + **Starting a curated list of awesome-astronomy-tools** (stefano)
 Create a curated/opinionated list of useful libraries, tools, configurations files that might be useful to the modern astronomer. See this [awesome list of awesome awesomeness](https://github.com/bayandin/awesome-awesomeness). In the long term, get it out and ask other people to PR to add to it.
+
++ **Gaussian process breakout session** (gully)
+The [Starfish](https://github.com/iancze/Starfish) code discussed above employs Gaussian Process regression.  Gully has now used this in his research and can host a breakout session tutorial if desired.
