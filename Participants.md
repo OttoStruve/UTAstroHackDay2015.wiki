@@ -20,3 +20,7 @@
 
 - Hwihyun Kim [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/hwihyun/)
+
+
+- Kyle KAplan [![github icon]
+(http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/kfkaplan/)
