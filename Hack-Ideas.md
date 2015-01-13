@@ -12,3 +12,6 @@ Create a curated/opinionated list of useful libraries, tools, configurations fil
 
 + **Gaussian process breakout session** (gully)
 The [Starfish](https://github.com/iancze/Starfish) code discussed above employs Gaussian Process regression.  Gully has now used this in his research and can host a breakout session tutorial if desired.
+
++ **Tools for interactive paper writing/presentation** (sarah)
+Maybe Andrew wants in on this too? I'm going to be a little late. This could go two ways - there are a bunch of tools out there to enhance collaborative paper writing, but I'm particularly interested in ways we can take advantage of the new online-only journal formats. It seems like rather than writing an old fashioned "print" style paper, we should design it in from the get-go. This could be as straight forward as how we link data directly, interactive plots, etc. 
