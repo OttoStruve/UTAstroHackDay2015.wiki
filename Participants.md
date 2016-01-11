@@ -25,5 +25,5 @@
 - Kyle Kaplan [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/kfkaplan/)
 
- - Brian Mulligan [![github icon]
+- Brian Mulligan [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrobit/)
