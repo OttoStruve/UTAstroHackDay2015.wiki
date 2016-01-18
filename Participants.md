@@ -28,5 +28,5 @@
 - Brian Mulligan [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrobit/)
 
-- Timur Sahin [![github icon]
+- [Timur Sahin] (http://spectroscopy.akdeniz.edu.tr) [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/timur-sahin)
