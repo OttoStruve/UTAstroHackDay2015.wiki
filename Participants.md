@@ -27,3 +27,6 @@
 
 - Brian Mulligan [![github icon]
 (http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/astrobit/)
+
+- Timur Sahin [![github icon]
+(http://uwescience.github.io/AstroData/media/images/github-black.png)](http://github.com/timur-sahin)
